@@ -13,6 +13,7 @@ The solution is modeled after [https://en.wikipedia.org/wiki/MEAN_(solution_stac
 The file directory is organized like so:
 * <code>config</code> - build and testing configuration
 * <code>lib</code> - compiled JS files after building, mirrors <code>src</code> directory
+* <code>node_modules</code> - dependencies
 * <code>public</code> - views and assets for webpages
 * <code>src</code> - main codebase, contains business logic for handling client interactions
 ** <code>middleware</code> - middleware
