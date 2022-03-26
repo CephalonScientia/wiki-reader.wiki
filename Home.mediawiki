@@ -17,4 +17,4 @@ The file directory is organized like so:
 * <code>src</code> - main codebase, contains business logic for handling client interactions
 ** <code>middleware</code> - middleware
 ** <code>services</code> - external services like database adapters
-* <code>test</code> - unit tests, should mirror
+* <code>test</code> - unit tests, should mirror <code>src</code> directory
