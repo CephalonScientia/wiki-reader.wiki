@@ -7,6 +7,7 @@ This project is a web app that serves article content on MediaWiki-based wikis t
 The solution is modeled after [https://en.wikipedia.org/wiki/MEAN_(solution_stack) MEAN]:
 * [https://docs.feathersjs.com/ Feathers] as the web framework
 * [https://vuejs.org/guide/introduction.html Vue.js] as the frontend framework
+* [https://tailwindcss.com/docs/installation TailwindCSS] as CSS framework
 * [https://nodejs.org/api/documentation.html Node.js] as the server runtime environment
 * [https://www.mongodb.com/docs/atlas/ MongoDB Atlas] as the database management system
 
@@ -18,4 +19,5 @@ The file directory is organized like so:
 * <code>src</code> - main codebase, contains business logic for handling client interactions
 ** <code>middleware</code> - middleware
 ** <code>services</code> - external services like database adapters
+** <code>stylesheets</code> - CSS files
 * <code>test</code> - unit tests, should mirror <code>src</code> directory
