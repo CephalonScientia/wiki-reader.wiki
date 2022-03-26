@@ -1,6 +1,6 @@
 Welcome to the wiki-reader wiki!
 
-This project is a web app that serves article content on MediaWiki-based wikis to clients via [https://www.mediawiki.org/wiki/API:Main_page MediaWiki's Action API].
+This project is a web app that serves article content on MediaWiki-based wikis to clients via [https://www.mediawiki.org/wiki/API:Main_page MediaWiki's Action API]. Main codebase is written in [https://www.typescriptlang.org/docs/handbook/typescript-from-scratch.html TypeScript].
 
 == Architecture ==
 
@@ -9,3 +9,12 @@ The solution is modeled after [https://en.wikipedia.org/wiki/MEAN_(solution_stac
 * [https://vuejs.org/guide/introduction.html Vue.js] as the frontend framework
 * [https://nodejs.org/api/documentation.html Node.js] as the server runtime environment
 * [https://www.mongodb.com/docs/atlas/ MongoDB Atlas] as the database management system
+
+The file directory is organized like so:
+* <code>config</code> - build and testing configuration
+* <code>lib</code> - compiled JS files after building, mirrors <code>src</code> directory
+* <code>public</code> - views and assets for webpages
+* <code>src</code> - main codebase, contains business logic for handling client interactions
+** <code>middleware</code> - middleware
+** <code>services</code> - external services like database adapters
+* <code>test</code> - unit tests, should mirror
