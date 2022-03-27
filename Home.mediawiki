@@ -35,3 +35,4 @@ Personally, I am developing on Windows 10 + WSL 2 (Ubuntu) using VSCode as my co
 
 == Further Reading ==
 * [https://12factor.net/ 12factor.net] - 12 tenets for a modern web app
+* [https://zendev.com/2018/09/17/frontend-architecture-lessons-from-nuxt-js.html 7 Frontend Architecture Lessons From Nuxt.js]
