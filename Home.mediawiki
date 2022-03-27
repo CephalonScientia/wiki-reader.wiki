@@ -12,7 +12,7 @@ The solution is modeled after [https://en.wikipedia.org/wiki/MEAN_(solution_stac
 * [https://www.mongodb.com/docs/atlas/ MongoDB Atlas] as the database management system
 
 The file directory is organized like so (see [https://nuxtjs.org/docs/directory-structure/nuxt docs] for more details):
-* <code>.nuxt</code> - main codebase, contains business logic for handling client interactions
+* <code>.nuxt</code> - main codebase, contains business logic for handling client interactions; auto-generated from `nuxt dev` or `nuxt build`
 * <code>components</code> - Vue.js components
 * <code>dist</code> - distribution directory for production ready HTML, assets, and scripts
 * <code>node_modules</code> - dependencies
