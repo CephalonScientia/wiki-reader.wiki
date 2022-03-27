@@ -28,5 +28,10 @@ The file directory is organized like so (see [https://nuxtjs.org/docs/directory-
 * <code>styles</code> - CSS files
 -->
 
+== Development ==
+Personally, I am developing on Windows 10 + WSL 2 (Ubuntu) using VSCode as my code editor, but you should be able to build and develop the app on native Unix platforms too. For guides on how to set up my workflow:
+* [https://docs.microsoft.com/en-us/windows/wsl/about What is the Windows Subsystem for Linux?] by Microsoft
+* [https://code.visualstudio.com/docs/remote/remote-overview VS Code Remote Development] by VSCode
+
 == Further Reading ==
 * [https://12factor.net/ 12factor.net] - 12 tenets for a modern web app
