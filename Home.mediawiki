@@ -29,4 +29,4 @@ The file directory is organized like so (see [https://nuxtjs.org/docs/directory-
 -->
 
 == Further Reading ==
-* https://12factor.net/
+* [https://12factor.net/ 12factor.net] - 12 tenets for a modern web app
