@@ -20,10 +20,13 @@ The file directory is organized like so (see [https://nuxtjs.org/docs/directory-
 * <code>static</code> - static assets for web pages
 * <code>store</code> - Vuex Store files to manage app state
 * <code>test</code> - unit tests, should mirror <code>src</code> directory
-<! -- For Feather app
+<!-- For Feather app
 * <code>config</code> - build and testing configuration
 * <code>src</code> - main codebase, contains business logic for handling client interactions
 ** <code>middleware</code> - middleware
 ** <code>services</code> - external services like database adapters
 * <code>styles</code> - CSS files
 -->
+
+== Further Reading ==
+* https://12factor.net/
