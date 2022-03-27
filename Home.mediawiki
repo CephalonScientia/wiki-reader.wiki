@@ -12,14 +12,14 @@ The solution is modeled after [https://en.wikipedia.org/wiki/MEAN_(solution_stac
 * [https://www.mongodb.com/docs/atlas/ MongoDB Atlas] as the database management system
 
 The file directory is organized like so (see [https://nuxtjs.org/docs/directory-structure/nuxt docs] for more details):
-* <code>.nuxt</code> - compiled JS files after building, mirrors <code>src</code> directory
+* <code>.nuxt</code> - main codebase, contains business logic for handling client interactions
 * <code>components</code> - Vue.js components
 * <code>dist</code> - distribution directory for production ready HTML, assets, and scripts
 * <code>node_modules</code> - dependencies
 * <code>pages</code> - views and routes for web pages
 * <code>static</code> - static assets for web pages
 * <code>store</code> - Vuex Store files to manage app state
-* <code>test</code> - unit tests, should mirror <code>src</code> directory
+* <code>test</code> - unit tests, should test each Vue component
 <!-- For Feather app
 * <code>config</code> - build and testing configuration
 * <code>src</code> - main codebase, contains business logic for handling client interactions
