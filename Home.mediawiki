@@ -42,6 +42,11 @@ Suggested VSCode extensions:
 * [https://marketplace.visualstudio.com/items?itemName=Orta.vscode-jest Jest] - run individual unit tests within VSCode
 * [https://marketplace.visualstudio.com/items?itemName=Gruntfuggly.todo-tree Todo Tree] - viewing TODOs in code
 
+== Deployment ==
+Nuxt.js apps can be deployed as static websites or hosted on web servers.
+
+See https://nuxtjs.org/deployments/github-pages for an example of static site hosting and https://nuxtjs.org/deployments/google-appengine for an example of deploying to the cloud.
+
 == Further Reading ==
 * [https://12factor.net/ 12factor.net] - 12 tenets for a modern web app
 * [https://zendev.com/2018/09/17/frontend-architecture-lessons-from-nuxt-js.html 7 Frontend Architecture Lessons From Nuxt.js]
