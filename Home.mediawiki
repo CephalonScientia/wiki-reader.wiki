@@ -37,9 +37,9 @@ Suggested VSCode extensions:
 * [https://marketplace.visualstudio.com/items?itemName=VisualStudioExptTeam.vscodeintellicode Visual Studio IntelliCode] - Intellisense
 * [https://marketplace.visualstudio.com/items?itemName=octref.vetur Vetur] - Vue Intellisense
 * [https://marketplace.visualstudio.com/items?itemName=bradlc.vscode-tailwindcssTailwind CSS Intellisense] - Tailwind Intellisense
-* [https://marketplace.visualstudio.com/items?itemName=EditorConfig.EditorConfig EditorConfig for VS Code] - workspace settings
-* [https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint ESLint] - code linting
-* [https://marketplace.visualstudio.com/items?itemName=Orta.vscode-jest Jest] - unit tests
+* [https://marketplace.visualstudio.com/items?itemName=EditorConfig.EditorConfig EditorConfig for VS Code] - standardizing workspace settings
+* [https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint ESLint] - code linting within VSCode
+* [https://marketplace.visualstudio.com/items?itemName=Orta.vscode-jest Jest] - run individual unit tests within VSCode
 
 == Further Reading ==
 * [https://12factor.net/ 12factor.net] - 12 tenets for a modern web app
