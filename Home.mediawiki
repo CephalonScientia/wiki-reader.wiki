@@ -33,6 +33,11 @@ Personally, I am developing on Windows 10 + WSL 2 (Ubuntu) using VSCode as my co
 * [https://docs.microsoft.com/en-us/windows/wsl/about What is the Windows Subsystem for Linux?] by Microsoft
 * [https://code.visualstudio.com/docs/remote/remote-overview VS Code Remote Development] by VSCode
 
+Suggested VSCode extensions:
+* [https://marketplace.visualstudio.com/items?itemName=VisualStudioExptTeam.vscodeintellicode Visual Studio IntelliCode] - Intellisense
+* [https://marketplace.visualstudio.com/items?itemName=octref.vetur Vetur] - Vue tooling
+* [https://marketplace.visualstudio.com/items?itemName=EditorConfig.EditorConfig EditorConfig for VS Code] - workspace settings
+
 == Further Reading ==
 * [https://12factor.net/ 12factor.net] - 12 tenets for a modern web app
 * [https://zendev.com/2018/09/17/frontend-architecture-lessons-from-nuxt-js.html 7 Frontend Architecture Lessons From Nuxt.js]
