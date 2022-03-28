@@ -35,7 +35,8 @@ Personally, I am developing on Windows 10 + WSL 2 (Ubuntu) using VSCode as my co
 
 Suggested VSCode extensions:
 * [https://marketplace.visualstudio.com/items?itemName=VisualStudioExptTeam.vscodeintellicode Visual Studio IntelliCode] - Intellisense
-* [https://marketplace.visualstudio.com/items?itemName=octref.vetur Vetur] - Vue tooling
+* [https://marketplace.visualstudio.com/items?itemName=octref.vetur Vetur] - Vue Intellisense
+* [https://marketplace.visualstudio.com/items?itemName=bradlc.vscode-tailwindcssTailwind CSS Intellisense] - Tailwind Intellisense
 * [https://marketplace.visualstudio.com/items?itemName=EditorConfig.EditorConfig EditorConfig for VS Code] - workspace settings
 * [https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint ESLint] - code linting
 * [https://marketplace.visualstudio.com/items?itemName=Orta.vscode-jest Jest] - unit tests
