@@ -1,6 +1,6 @@
 Welcome to the wiki-reader wiki!
 
-This project is a web app that serves article content on MediaWiki-based wikis to clients via [https://www.mediawiki.org/wiki/API:Main_page MediaWiki's Action API]. Main codebase is written in [https://www.typescriptlang.org/docs/handbook/typescript-from-scratch.html TypeScript].
+This project is a web app that serves article content on MediaWiki-based wikis to clients via [https://www.mediawiki.org/wiki/API:Main_page MediaWiki's Action API]. Main codebase is written in vanilla JavaScript<!--[https://www.typescriptlang.org/docs/handbook/typescript-from-scratch.html TypeScript]-->.
 
 == Architecture ==
 
