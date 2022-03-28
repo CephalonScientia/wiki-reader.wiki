@@ -5,7 +5,7 @@ This project is a web app that serves article content on MediaWiki-based wikis t
 == Architecture ==
 
 The solution is modeled after [https://en.wikipedia.org/wiki/MEAN_(solution_stack) MEAN]:
-* [https://nuxtjs.org/docs/get-started/installation Nuxt.js] as the web framework
+* [https://nuxtjs.org/docs/get-started/installation Nuxt.js] (v2) as the web framework
 * [https://vuejs.org/guide/introduction.html Vue.js] as the frontend framework
 * [https://tailwindcss.com/docs/installation TailwindCSS] as the CSS framework
 * [https://nodejs.org/api/documentation.html Node.js] as the server runtime environment
